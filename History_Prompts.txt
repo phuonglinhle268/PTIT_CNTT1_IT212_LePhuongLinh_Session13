@@ -1,0 +1,16 @@
+1. Tôi đang xây dựng SRS cho Hệ thống Quản lý Bệnh viện Đa khoa (SmartHospital).
+Hãy đóng vai System Analyst và viết Problem Statement, mục tiêu dự án, và phạm vi hệ thống (Scope),
+với 5 actor: Bệnh nhân, Bác sĩ, Y tá, Lễ tân/Thu ngân, Quản lý bệnh viện;
+5 module: Đặt lịch & Tiếp nhận, Hồ sơ bệnh án điện tử, Khám & Kê đơn, Viện phí & Bảo hiểm, Quản lý Nội trú & Giường bệnh
+
+2. Dựa trên 5 actor và 5 module ở trên, hãy viết User Stories chi tiết cho từng actor (ít nhất 3 story/actor),
+theo format "Là [actor], tôi muốn [chức năng], để [mục đích]".
+
+3.Vẽ sơ đồ Use Case bằng Mermaid syntax thể hiện rõ tương tác của cả 5 actor với các use case chính trong 5 module trên
+
+4.Hãy thiết kế sơ đồ ERD (Entity Relationship Diagram) bằng Mermaid cho cơ sở dữ liệu của hệ thống,
+bao gồm các bảng chính (Patient, Doctor, Appointment, MedicalRecord, Prescription, Invoice, Bed, ...)
+và định nghĩa rõ quan hệ 1-N, N-N giữa chúng.
+
+5. Sơ đồ Use Case đang thiếu Actor Quản lý bệnh viện thực hiện chức năng xem báo cáo doanh thu.
+Hãy bổ sung use case đó, đồng thời thêm trường "Trạng thái thanh toán" (Pending/Paid/Overdue) vào bảng Invoice trong ERD
